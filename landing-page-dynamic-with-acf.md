@@ -2,6 +2,9 @@
 
 > Complete guide for converting static HTML landing pages into dynamic WordPress templates using Advanced Custom Fields (ACF).
 
+## Tested on
+1. Qween CLI
+
 ---
 
 ## 📋 Table of Contents
